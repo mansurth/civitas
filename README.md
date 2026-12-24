@@ -39,6 +39,4 @@ A proposta é desenvolver um sistema organizado, estruturado e preparado para ev
 
 O projeto está em fase de estruturação do banco de dados e desenvolvimento de sua base tecnológica.
 
----
 
-**CIVITAS — Tecnologia, informação e cidadania.**
